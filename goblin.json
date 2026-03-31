@@ -1,0 +1,13 @@
+{
+    "nome": "Goblin",
+    "tipo": "Humanoide",
+    "pv": 30,
+    "ca": 15,
+    "ataques": [
+        "Adaga",
+        "Flecha"
+    ],
+    "imunidades": [],
+    "fraquezas": [],
+    "resistencias": []
+}

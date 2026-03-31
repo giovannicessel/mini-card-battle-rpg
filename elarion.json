@@ -1,0 +1,13 @@
+{
+    "nome": "Elarion",
+    "tipo": "Humanoide",
+    "classe": "Mago",
+    "pv": 18,
+    "ca": 17,
+    "ataques": [
+        "raio de fogo"
+    ],
+    "imunidades": [],
+    "fraquezas": [],
+    "resistencias": []
+}
